@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local tracking data & backups (never commit real data)
+backups/
+whatsapp_images/
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.bak
+~$*
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+.env*
+
+# Captured/downloaded WhatsApp media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+*.mov
+*.avi
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

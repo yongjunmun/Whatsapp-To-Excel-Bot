@@ -1,0 +1,16 @@
+# Keep repository text files consistent across operating systems.
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Never modify binary tracking or media files if they are added intentionally.
+*.xlsx binary
+*.xlsm binary
+*.xls binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
