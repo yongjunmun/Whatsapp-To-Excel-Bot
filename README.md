@@ -17,17 +17,14 @@ every run.
 
 ---
 
-## Upload directly to GitHub
+## Before you commit your own version
 
-This folder is commit-ready. Create or open an empty GitHub repository, choose
-**Add file → Upload files**, then drag **all files from this folder** onto the
-upload page and commit them. Keep the dotfiles (`.gitignore` and
-`.gitattributes`) included—they prevent private workbooks, images, backups,
-environment files, and local editor settings from being committed accidentally.
-
-Before uploading any later customization, review the staged files and confirm
-that they contain no real chat names, participant names, internal paths,
-production equipment mappings, workbooks, logs, or downloaded media.
+This is a template you are meant to edit. Before committing your customization,
+review the staged files and confirm that they contain no real chat names,
+participant names, internal paths, production equipment mappings, workbooks,
+logs, or downloaded media. Keep `.gitignore` and `.gitattributes` — they exist to
+stop private workbooks, images, backups, environment files, and local editor
+settings from being committed accidentally.
 
 ---
 
